@@ -22,10 +22,19 @@ export default function RootLayout({
 }: Readonly<{
   children: React.ReactNode;
 }>) {
-return (
-    <>
-      <TopMenu />
-      {children}
-    </>
-  )
+  return (
+    <html lang="en">
+      
+      <body className={`${geistSans.variable} ${geistMono.variable}`}>
+        <div className=" w-full h-16 ">
+        <TopMenu />
+        </div>
+        
+        <div>
+          {children}
+        </div>
+        
+      </body>
+    </html>
+  );
 }
